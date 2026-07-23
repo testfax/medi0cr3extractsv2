@@ -1,0 +1,6 @@
+bin/
+obj/
+work/
+output/
+state/
+*.zip

@@ -1,0 +1,9 @@
+{
+  "dataP4k": "C:\\Program Files\\Roberts Space Industries\\StarCitizen\\LIVE\\Data.p4k",
+  "starBreaker": "tools\\StarBreaker\\starbreaker.exe",
+  "workDirectory": "work",
+  "outputDirectory": "output",
+  "workerCount": 32,
+  "memoryUsePercent": 70,
+  "minimumFreeSpaceGb": 100
+}
