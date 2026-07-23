@@ -7,7 +7,7 @@ V2 intentionally excludes textures, meshes, geometry, materials, shaders, animat
 ## Quick start
 
 1. Review `dataP4k` in `extractor.settings.json`.
-2. Double-click `Run-Full-Export.bat`.
+2. Double-click `medi0cr3extractsv2.exe` or `Run-Full-Export.bat`.
 
 Or use PowerShell:
 
